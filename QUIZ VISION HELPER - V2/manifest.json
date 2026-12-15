@@ -11,7 +11,7 @@
     "<all_urls>"
   ],
   "background": {
-    "service_worker": "background.js"
+    "service_worker": "background_v2.js"
   },
   "content_scripts": [
     {
@@ -19,7 +19,7 @@
         "<all_urls>"
       ],
       "js": [
-        "content.js"
+        "content_v2.js"
       ],
       "run_at": "document_idle"
     }

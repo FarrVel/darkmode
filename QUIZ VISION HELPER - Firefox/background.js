@@ -1,8 +1,5 @@
 const API_KEYS = [
-  "AQ.Ab8RN6J4JOGkkgS_60HJWNUeL5iAjwEuonnNuZ6z3eREKsKnUQ",
-  // Tambahkan API key Gemini cadangan di bawah ini (hapus tanda //):
-  // "API_KEY_CADANGAN_2",
-  // "API_KEY_CADANGAN_3"
+  //ISI API
 ];
 
 const MODELS = [
