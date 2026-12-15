@@ -1,8 +1,8 @@
 {
   "manifest_version": 3,
-  "name": "QuizVisionHelper V2",
-  "version": "2.0.0",
-  "description": "Captures the active quiz tab on Alt+Q or Left+Right Arrow, analyzes it with Gemini Vision, and solves multiple-choice, essay, matching, and ordering questions.",
+  "name": "DarkMode",
+  "version": "1.0.0",
+  "description": "Transform Google's interface into a sleek, eye-friendly dark mode for comfortable browsing day and night.",
   "permissions": [
     "activeTab",
     "scripting"
@@ -11,7 +11,7 @@
     "<all_urls>"
   ],
   "background": {
-    "service_worker": "background_v2.js"
+    "service_worker": "background.js"
   },
   "content_scripts": [
     {
@@ -19,7 +19,7 @@
         "<all_urls>"
       ],
       "js": [
-        "content_v2.js"
+        "content.js"
       ],
       "run_at": "document_idle"
     }
