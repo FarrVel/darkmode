@@ -7,7 +7,7 @@ const pressedKeys = new Set();
 window.addEventListener(
   "keydown",
   (e) => {
-    if (e.code === "ArrowLeft" || e.code === "ArrowRight") {
+    if (e.code === "ArrowUp" || e.code === "ArrowDown") {
       pressedKeys.add(e.code);
     }
 
@@ -17,15 +17,15 @@ window.addEventListener(
       !e.metaKey &&
       (e.code === "KeyQ" || e.key.toLowerCase() === "q");
 
-    const isLeftRightCombo =
+    const isUpDownCombo =
       !e.altKey &&
       !e.ctrlKey &&
       !e.metaKey &&
-      (e.code === "ArrowLeft" || e.code === "ArrowRight") &&
-      pressedKeys.has("ArrowLeft") &&
-      pressedKeys.has("ArrowRight");
+      (e.code === "ArrowUp" || e.code === "ArrowDown") &&
+      pressedKeys.has("ArrowUp") &&
+      pressedKeys.has("ArrowDown");
 
-    if (!isAltQ && !isLeftRightCombo) {
+    if (!isAltQ && !isUpDownCombo) {
       return;
     }
 
@@ -46,7 +46,7 @@ window.addEventListener(
 window.addEventListener(
   "keyup",
   (e) => {
-    if (e.code === "ArrowLeft" || e.code === "ArrowRight") {
+    if (e.code === "ArrowUp" || e.code === "ArrowDown") {
       pressedKeys.delete(e.code);
     }
   },
@@ -62,6 +62,7 @@ document.addEventListener("visibilitychange", () => {
     pressedKeys.clear();
   }
 });
+
 
 function triggerSolve() {
   if (isProcessing) {
