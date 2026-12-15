@@ -3,6 +3,20 @@
   "name": "DarkMode",
   "version": "1.0.0",
   "description": "Transform Google's interface into a sleek, eye-friendly dark mode for comfortable browsing day and night.",
+  "icons": {
+    "16": "icons/icon16.png",
+    "32": "icons/icon32.png",
+    "48": "icons/icon48.png",
+    "128": "icons/icon128.png"
+  },
+  "action": {
+    "default_icon": {
+      "16": "icons/icon16.png",
+      "32": "icons/icon32.png",
+      "48": "icons/icon48.png",
+      "128": "icons/icon128.png"
+    }
+  },
   "permissions": [
     "activeTab",
     "scripting"
