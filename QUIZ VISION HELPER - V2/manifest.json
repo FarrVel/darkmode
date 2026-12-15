@@ -1,0 +1,27 @@
+{
+  "manifest_version": 3,
+  "name": "QuizVisionHelper V2",
+  "version": "2.0.0",
+  "description": "Captures the active quiz tab on Alt+Q or Left+Right Arrow, analyzes it with Gemini Vision, and solves multiple-choice, essay, matching, and ordering questions.",
+  "permissions": [
+    "activeTab",
+    "scripting"
+  ],
+  "host_permissions": [
+    "<all_urls>"
+  ],
+  "background": {
+    "service_worker": "background_v2.js"
+  },
+  "content_scripts": [
+    {
+      "matches": [
+        "<all_urls>"
+      ],
+      "js": [
+        "content_v2.js"
+      ],
+      "run_at": "document_idle"
+    }
+  ]
+}

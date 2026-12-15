@@ -1,0 +1,2709 @@
+[Page 1]
+Introduction: 1-1
+Chapter 1
+Introduction
+A note on the use of these PowerPoint slides:
+We’re making these slides freely available to all (faculty, students, 
+readers). They’re in PowerPoint form so you see the animations; and 
+can add, modify, and delete slides  (including this one) and slide content 
+to suit your needs. They obviously represent a lot of work on our part. 
+In return for use, we only ask the following:
+▪ If you use these slides (e.g., in a class) that you mention their 
+source (after all, we’d like people to use our book!)
+▪ If you post any slides on a www site, that you note that they are 
+adapted from (or perhaps identical to) our slides, and note our 
+copyright of this material.
+For a revision history, see the slide note for this page. 
+Thanks and enjoy!  JFK/KWR
+All material copyright 1996-2025
+J.F Kurose and K.W. Ross, All Rights Reserved
+Computer Networking: A 
+Top-Down Approach 
+9th edition 
+Jim Kurose, Keith Ross
+Pearson, 2025
+
+[Page 2]
+Chapter 1: introduction
+Chapter goal:
+▪ Get “feel,” “big picture,” 
+introduction to terminology
+• more depth, detail later in 
+course
+▪
+▪
+▪
+▪
+▪
+▪
+▪
+Introduction: 1-2
+
+[Page 3]
+Chapter 1: introduction
+Chapter goal:
+▪ Get “feel,” “big picture,” 
+introduction to terminology
+• more depth, detail later in 
+course
+Overview/roadmap:
+▪
+▪
+▪
+▪
+▪
+▪
+▪
+Introduction: 1-2
+
+[Page 4]
+Chapter 1: introduction
+Chapter goal:
+▪ Get “feel,” “big picture,” 
+introduction to terminology
+• more depth, detail later in 
+course
+Overview/roadmap:
+▪ What is the Internet? What is a 
+protocol?
+▪
+▪
+▪
+▪
+▪
+▪
+Introduction: 1-2
+
+[Page 5]
+Chapter 1: introduction
+Chapter goal:
+▪ Get “feel,” “big picture,” 
+introduction to terminology
+• more depth, detail later in 
+course
+Overview/roadmap:
+▪ What is the Internet? What is a 
+protocol?
+▪ Network edge: hosts, access network, 
+physical media
+▪
+▪
+▪
+▪
+▪
+Introduction: 1-2
+
+[Page 6]
+Chapter 1: introduction
+Chapter goal:
+▪ Get “feel,” “big picture,” 
+introduction to terminology
+• more depth, detail later in 
+course
+Overview/roadmap:
+▪ What is the Internet? What is a 
+protocol?
+▪ Network edge: hosts, access network, 
+physical media
+▪ Network core: packet/circuit switching, 
+internet structure
+▪
+▪
+▪
+▪
+Introduction: 1-2
+
+[Page 7]
+Chapter 1: introduction
+Chapter goal:
+▪ Get “feel,” “big picture,” 
+introduction to terminology
+• more depth, detail later in 
+course
+Overview/roadmap:
+▪ What is the Internet? What is a 
+protocol?
+▪ Network edge: hosts, access network, 
+physical media
+▪ Network core: packet/circuit switching, 
+internet structure
+▪ Performance: loss, delay, throughput
+▪
+▪
+▪
+Introduction: 1-2
+
+[Page 8]
+Chapter 1: introduction
+Chapter goal:
+▪ Get “feel,” “big picture,” 
+introduction to terminology
+• more depth, detail later in 
+course
+Overview/roadmap:
+▪ What is the Internet? What is a 
+protocol?
+▪ Network edge: hosts, access network, 
+physical media
+▪ Network core: packet/circuit switching, 
+internet structure
+▪ Performance: loss, delay, throughput
+▪ Protocol layers, service models
+▪
+▪
+Introduction: 1-2
+
+[Page 9]
+Chapter 1: introduction
+Chapter goal:
+▪ Get “feel,” “big picture,” 
+introduction to terminology
+• more depth, detail later in 
+course
+Overview/roadmap:
+▪ What is the Internet? What is a 
+protocol?
+▪ Network edge: hosts, access network, 
+physical media
+▪ Network core: packet/circuit switching, 
+internet structure
+▪ Performance: loss, delay, throughput
+▪ Protocol layers, service models
+▪ Security
+▪
+Introduction: 1-2
+
+[Page 10]
+Chapter 1: introduction
+Chapter goal:
+▪ Get “feel,” “big picture,” 
+introduction to terminology
+• more depth, detail later in 
+course
+Overview/roadmap:
+▪ What is the Internet? What is a 
+protocol?
+▪ Network edge: hosts, access network, 
+physical media
+▪ Network core: packet/circuit switching, 
+internet structure
+▪ Performance: loss, delay, throughput
+▪ Protocol layers, service models
+▪ Security
+▪ History
+Introduction: 1-2
+
+[Page 11]
+Internet
+The Internet: a “nuts and bolts” view
+Introduction: 1-3
+
+[Page 12]
+Internet
+The Internet: a “nuts and bolts” view
+Billions of connected 
+computing devices: 
+▪ hosts = end systems 
+▪ running network apps at 
+Internet’s “edge”
+Introduction: 1-3
+
+[Page 13]
+Internet
+The Internet: a “nuts and bolts” view
+Packet switches: forward 
+packets (chunks of data)
+▪ routers, switches
+Billions of connected 
+computing devices: 
+▪ hosts = end systems 
+▪ running network apps at 
+Internet’s “edge”
+Introduction: 1-3
+
+[Page 14]
+Internet
+The Internet: a “nuts and bolts” view
+Packet switches: forward 
+packets (chunks of data)
+▪ routers, switches
+Communication links
+▪ fiber, copper, radio, satellite
+▪ transmission rate: bandwidth
+Billions of connected 
+computing devices: 
+▪ hosts = end systems 
+▪ running network apps at 
+Internet’s “edge”
+Introduction: 1-3
+
+[Page 15]
+Internet
+The Internet: a “nuts and bolts” view
+mobile network
+home network
+enterprise
+network
+national or global ISP
+local or 
+regional ISP
+datacenter 
+network
+content 
+provider 
+network
+Packet switches: forward 
+packets (chunks of data)
+▪ routers, switches
+Communication links
+▪ fiber, copper, radio, satellite
+▪ transmission rate: bandwidth
+Billions of connected 
+computing devices: 
+▪ hosts = end systems 
+▪ running network apps at 
+Internet’s “edge”
+Networks
+▪ collection of devices, routers, 
+links: managed by an organization
+Introduction: 1-3
+
+[Page 16]
+“Fun” Internet-connected devices
+Introduction: 1-4
+
+[Page 17]
+“Fun” Internet-connected devices
+Internet phones
+Slingbox: remote
+control cable TV
+Gaming devices
+Introduction: 1-4
+
+[Page 18]
+“Fun” Internet-connected devices
+Internet phones
+Slingbox: remote
+control cable TV
+Security Camera
+IP picture frame
+Internet 
+refrigerator
+Tweet-a-watt: 
+monitor energy use
+sensorized,
+bed
+mattress
+Amazon Echo
+Gaming devices
+Introduction: 1-4
+
+[Page 19]
+“Fun” Internet-connected devices
+Internet phones
+Slingbox: remote
+control cable TV
+Security Camera
+IP picture frame
+Internet 
+refrigerator
+Tweet-a-watt: 
+monitor energy use
+sensorized,
+bed
+mattress
+Amazon Echo
+Gaming devices
+cars
+scooters
+bikes
+Introduction: 1-4
+
+[Page 20]
+“Fun” Internet-connected devices
+Internet phones
+Slingbox: remote
+control cable TV
+Security Camera
+IP picture frame
+Internet 
+refrigerator
+Tweet-a-watt: 
+monitor energy use
+sensorized,
+bed
+mattress
+Amazon Echo
+Gaming devices
+cars
+scooters
+bikes
+Introduction: 1-4
+Pacemaker & Monitor
+AR devices
+Fitbit
+diapers
+
+[Page 21]
+“Fun” Internet-connected devices
+Web-enabled toaster +
+weather forecaster
+Internet phones
+Slingbox: remote
+control cable TV
+Security Camera
+IP picture frame
+Internet 
+refrigerator
+Tweet-a-watt: 
+monitor energy use
+sensorized,
+bed
+mattress
+Amazon Echo
+Gaming devices
+cars
+scooters
+bikes
+Introduction: 1-4
+Pacemaker & Monitor
+AR devices
+Fitbit
+diapers
+
+[Page 22]
+“Fun” Internet-connected devices
+Web-enabled toaster +
+weather forecaster
+Internet phones
+Slingbox: remote
+control cable TV
+Security Camera
+IP picture frame
+Internet 
+refrigerator
+Tweet-a-watt: 
+monitor energy use
+sensorized,
+bed
+mattress
+Amazon Echo
+Others?
+Gaming devices
+cars
+scooters
+bikes
+Introduction: 1-4
+Pacemaker & Monitor
+AR devices
+Fitbit
+diapers
+
+[Page 23]
+▪ Internet: “network of networks”
+• Interconnected ISPs
+The Internet: a “nuts and bolts” view
+mobile network
+home network
+enterprise
+network
+national or global ISP
+local or 
+regional ISP
+datacenter 
+network
+content 
+provider 
+network
+Introduction: 1-5
+
+[Page 24]
+▪ Internet: “network of networks”
+• Interconnected ISPs
+The Internet: a “nuts and bolts” view
+mobile network
+home network
+enterprise
+network
+national or global ISP
+local or 
+regional ISP
+datacenter 
+network
+content 
+provider 
+network
+▪ protocols are everywhere
+• control sending, receiving of 
+messages
+• e.g., HTTP (Web), streaming video, 
+Zoom, TCP, IP, WiFi, 4/5G, Ethernet
+Ethernet
+HTTP
+Skype IP
+WiFi
+4G
+TCP
+Streaming
+video
+Introduction: 1-5
+
+[Page 25]
+▪ Internet: “network of networks”
+• Interconnected ISPs
+The Internet: a “nuts and bolts” view
+mobile network
+home network
+enterprise
+network
+national or global ISP
+local or 
+regional ISP
+datacenter 
+network
+content 
+provider 
+network
+▪ protocols are everywhere
+• control sending, receiving of 
+messages
+• e.g., HTTP (Web), streaming video, 
+Zoom, TCP, IP, WiFi, 4/5G, Ethernet
+Ethernet
+HTTP
+Skype IP
+WiFi
+4G
+TCP
+Streaming
+video
+▪ Internet  standards
+• RFC: Request for Comments
+• IETF: Internet Engineering Task 
+Force
+Introduction: 1-5
+
+[Page 26]
+▪ Infrastructure that provides 
+services to applications:
+• Web, streaming video, multimedia 
+teleconferencing, email, games, e-
+commerce, social media, inter-
+connected appliances, …
+The Internet: a “services” view
+mobile network
+home network
+enterprise
+network
+national or global ISP
+local or 
+regional ISP
+datacenter 
+network
+content 
+provider 
+network
+HTTP
+Skype
+Streaming
+video
+Introduction: 1-6
+
+[Page 27]
+▪ Infrastructure that provides 
+services to applications:
+• Web, streaming video, multimedia 
+teleconferencing, email, games, e-
+commerce, social media, inter-
+connected appliances, …
+The Internet: a “services” view
+mobile network
+home network
+enterprise
+network
+national or global ISP
+local or 
+regional ISP
+datacenter 
+network
+content 
+provider 
+network
+HTTP
+Skype
+Streaming
+video
+▪ provides programming interface 
+to distributed applications:
+• “hooks” allowing sending/receiving  
+apps to “connect” to, use  Internet 
+transport service
+• provides service options, analogous 
+to postal service
+Introduction: 1-6
+
+[Page 28]
+What’s a protocol?
+Human protocols:
+▪ “what’s the time?”
+▪ “I have a question”
+▪ introductions
+Introduction: 1-7
+
+[Page 29]
+What’s a protocol?
+Human protocols:
+▪ “what’s the time?”
+▪ “I have a question”
+▪ introductions
+Rules for:
+… specific messages sent
+… specific actions taken 
+when message received, 
+or other events
+Introduction: 1-7
+
+[Page 30]
+What’s a protocol?
+Human protocols:
+▪ “what’s the time?”
+▪ “I have a question”
+▪ introductions
+Network protocols:
+▪ computers (devices) rather than humans
+▪ all communication activity in Internet 
+governed by protocols
+Rules for:
+… specific messages sent
+… specific actions taken 
+when message received, 
+or other events
+Introduction: 1-7
+
+[Page 31]
+What’s a protocol?
+Human protocols:
+▪ “what’s the time?”
+▪ “I have a question”
+▪ introductions
+Network protocols:
+▪ computers (devices) rather than humans
+▪ all communication activity in Internet 
+governed by protocols
+Protocols define the format, order of 
+messages sent and received among 
+network entities, and actions taken
+on message transmission, receipt
+Rules for:
+… specific messages sent
+… specific actions taken 
+when message received, 
+or other events
+Introduction: 1-7
+
+[Page 32]
+What’s a protocol?
+A human protocol and a computer network protocol:
+Q: other human protocols? 
+Hi
+Hi
+Got the
+time?
+2:00
+time
+Introduction: 1-8
+
+[Page 33]
+What’s a protocol?
+A human protocol and a computer network protocol:
+Q: other human protocols? 
+Hi
+Hi
+Got the
+time?
+2:00
+time
+TCP connection
+response
+<file>
+TCP connection
+request
+GET http://gaia.cs.umass.edu/kurose_ross
+Introduction: 1-8
+
+[Page 34]
+Chapter 1: roadmap
+Introduction: 1-9
+▪ What is the Internet?
+▪ What is a protocol?
+▪ Network edge: hosts, access network, 
+physical media
+▪ Network core: packet/circuit 
+switching, internet structure
+▪ Performance: loss, delay, throughput
+▪ Security
+▪ Protocol layers, service models
+▪ History
+
+[Page 35]
+A closer look at Internet structure
+mobile network
+home network
+enterprise
+network
+national or global ISP
+local or 
+regional ISP
+datacenter 
+network
+content 
+provider 
+network
+▪
+▪
+Introduction: 1-10
+
+[Page 36]
+A closer look at Internet structure
+mobile network
+home network
+enterprise
+network
+national or global ISP
+local or 
+regional ISP
+datacenter 
+network
+content 
+provider 
+network
+Network edge:
+▪ hosts: clients and servers
+▪ servers often in data centers
+Introduction: 1-10
+
+[Page 37]
+A closer look at Internet structure
+mobile network
+home network
+enterprise
+network
+national or global ISP
+local or 
+regional ISP
+datacenter 
+network
+content 
+provider 
+network
+Network edge:
+▪ hosts: clients and servers
+▪ servers often in data centers
+Access networks, physical media:
+▪wired, wireless communication links
+Introduction: 1-11
+
+[Page 38]
+A closer look at Internet structure
+Network edge:
+▪ hosts: clients and servers
+▪ servers often in data centers
+Access networks, physical media:
+▪wired, wireless communication links
+Network core: 
+▪ interconnected routers
+▪ network of networks
+mobile network
+home network
+enterprise
+network
+national or global ISP
+local or 
+regional ISP
+datacenter 
+network
+content 
+provider 
+network
+Introduction: 1-12
+
+[Page 39]
+Access networks and physical media
+mobile network
+home network
+enterprise
+network
+national or global ISP
+local or 
+regional ISP
+datacenter 
+network
+content 
+provider 
+network
+Q: How to connect end systems 
+to edge router?
+▪ residential access nets
+▪ institutional access networks (school, 
+company)
+▪ mobile access networks (WiFi, 4G/5G)
+Introduction: 1-13
+
+[Page 40]
+Access networks: cable-based access
+cable
+modem
+splitter
+…
+cable headend
+Introduction: 1-14
+
+[Page 41]
+Access networks: cable-based access
+cable
+modem
+splitter
+…
+cable headend
+Channels
+V
+I
+D
+E
+O
+V
+I
+D
+E
+O
+V
+I
+D
+E
+O
+V
+I
+D
+E
+O
+V
+I
+D
+E
+O
+V
+I
+D
+E
+O
+D
+A
+T
+A
+D
+A
+T
+A
+C
+O
+N
+T
+R
+O
+L
+1 2 3 4 5 6 7 8 9
+frequency division multiplexing (FDM): different channels transmitted in 
+different frequency bands
+Introduction: 1-14
+
+[Page 42]
+Access networks: cable-based access
+cable
+modem
+splitter
+…
+cable headend
+data, TV transmitted at different 
+frequencies over shared cable 
+distribution network
+▪ HFC: hybrid fiber coax
+• asymmetric: up to 40 Mbps – 1.2 Gbps downstream transmission rate, 30-100 Mbps 
+upstream transmission rate
+▪ network of cable, fiber attaches homes to ISP router
+• homes share access network to cable headend 
+cable modem
+termination systemCMTS
+ISP
+Introduction: 1-15
+
+[Page 43]
+ISP
+Access networks: digital subscriber line (DSL)
+central office telephone
+network
+DSLAM
+voice, data transmitted
+at different frequencies over
+dedicated line to central office
+▪ use existing telephone line to central office DSLAM
+• data over DSL phone line goes to Internet
+• voice over DSL phone line goes to telephone net
+▪
+▪
+DSL
+modem
+splitter
+DSL access 
+multiplexer
+Introduction: 1-16
+
+[Page 44]
+ISP
+Access networks: digital subscriber line (DSL)
+central office telephone
+network
+DSLAM
+voice, data transmitted
+at different frequencies over
+dedicated line to central office
+▪ use existing telephone line to central office DSLAM
+• data over DSL phone line goes to Internet
+• voice over DSL phone line goes to telephone net
+▪ 24-52 Mbps dedicated downstream transmission rate 
+▪ 3.5-16 Mbps dedicated upstream transmission rate
+DSL
+modem
+splitter
+DSL access 
+multiplexer
+Introduction: 1-16
+
+[Page 45]
+Access networks: home networks
+Introduction: 1-17
+
+[Page 46]
+Access networks: home networks
+to/from headend or 
+central office
+Introduction: 1-17
+
+[Page 47]
+Access networks: home networks
+to/from headend or 
+central office
+cable or DSL modem
+Introduction: 1-17
+
+[Page 48]
+Access networks: home networks
+to/from headend or 
+central office
+cable or DSL modem
+router, firewall, NAT
+Introduction: 1-17
+
+[Page 49]
+Access networks: home networks
+to/from headend or 
+central office
+cable or DSL modem
+router, firewall, NAT
+wired Ethernet (1 Gbps)
+Introduction: 1-17
+
+[Page 50]
+Access networks: home networks
+to/from headend or 
+central office
+cable or DSL modem
+router, firewall, NAT
+wired Ethernet (1 Gbps)
+WiFi wireless access 
+point (54, 450 Mbps)
+Introduction: 1-17
+
+[Page 51]
+Access networks: home networks
+to/from headend or 
+central office
+cable or DSL modem
+router, firewall, NAT
+wired Ethernet (1 Gbps)
+WiFi wireless access 
+point (54, 450 Mbps)
+often combined 
+in single box
+Introduction: 1-17
+
+[Page 52]
+Access networks: home networks
+to/from headend or 
+central office
+cable or DSL modem
+router, firewall, NAT
+wired Ethernet (1 Gbps)
+WiFi wireless access 
+point (54, 450 Mbps)
+Wireless and wired
+devices
+often combined 
+in single box
+Introduction: 1-17
+
+[Page 53]
+Wireless access networks
+Shared wireless access network connects end system to router
+▪ via base station aka “access point”
+Wireless local area networks 
+(WLANs)
+▪ typically within or around 
+building (~100 ft)
+▪ 802.11b/g/n (WiFi): 11, 54, 450 
+Mbps transmission rate
+to Internet
+Introduction: 1-18
+
+[Page 54]
+Wireless access networks
+Shared wireless access network connects end system to router
+▪ via base station aka “access point”
+to Internet
+Wide-area cellular access networks
+▪ provided by mobile, cellular network 
+operator (10’s km)
+▪ 10’s Mbps 
+▪ 4G/5G cellular networks
+Introduction: 1-18
+
+[Page 55]
+Access networks: enterprise networks
+▪ companies, universities, etc.
+▪ mix of wired, wireless link technologies, connecting a mix of switches 
+and routers (we’ll cover differences shortly)
+▪ Ethernet: wired access at 100Mbps, 1Gbps, 10Gbps 
+▪ WiFi: wireless access points at 11, 54, 450 Mbps 
+Ethernet 
+switch
+institutional mail,
+web servers
+institutional router
+Enterprise link to 
+ISP (Internet)
+Introduction: 1-19
+
+[Page 56]
+Access networks: data center networks
+▪ high-bandwidth links (10s to 100s 
+Gbps) connect hundreds to thousands 
+of servers together, and to Internet
+mobile network
+home network
+enterprise
+network
+national or global ISP
+local or 
+regional ISP
+datacenter 
+network
+content 
+provider 
+network
+Courtesy: Massachusetts Green High Performance Computing 
+Center (mghpcc.org)
+Introduction: 1-20
+
+[Page 57]
+Host: sends packets of data
+host sending function:
+▪
+▪
+▪
+•
+R: link transmission rate
+host
+12
+two packets, 
+L bits each
+Introduction: 1-21
+
+[Page 58]
+Host: sends packets of data
+host sending function:
+▪ takes application message
+▪
+▪
+•
+R: link transmission rate
+host
+12
+two packets, 
+L bits each
+Introduction: 1-21
+
+[Page 59]
+Host: sends packets of data
+host sending function:
+▪ takes application message
+▪ breaks into smaller chunks, 
+known as packets, of length L bits
+▪
+•
+R: link transmission rate
+host
+12
+two packets, 
+L bits each
+Introduction: 1-21
+
+[Page 60]
+Host: sends packets of data
+host sending function:
+▪ takes application message
+▪ breaks into smaller chunks, 
+known as packets, of length L bits
+▪ transmits packet into access 
+network at transmission rate R
+•
+R: link transmission rate
+host
+12
+two packets, 
+L bits each
+Introduction: 1-21
+
+[Page 61]
+Host: sends packets of data
+host sending function:
+▪ takes application message
+▪ breaks into smaller chunks, 
+known as packets, of length L bits
+▪ transmits packet into access 
+network at transmission rate R
+• link transmission rate, aka link 
+capacity, aka link bandwidth R: link transmission rate
+host
+12
+two packets, 
+L bits each
+Introduction: 1-21
+
+[Page 62]
+Host: sends packets of data
+host sending function:
+▪ takes application message
+▪ breaks into smaller chunks, 
+known as packets, of length L bits
+▪ transmits packet into access 
+network at transmission rate R
+• link transmission rate, aka link 
+capacity, aka link bandwidth R: link transmission rate
+host
+12
+two packets, 
+L bits each
+packet
+transmission
+delay
+time needed to
+transmit L-bit
+packet into link
+L (bits)
+R (bits/sec)
+= =
+Introduction: 1-21
+
+[Page 63]
+Links: physical media
+▪ bit: propagates between
+transmitter/receiver pairs
+▪ physical link: what lies 
+between transmitter & 
+receiver
+▪ guided media: 
+• signals propagate in solid 
+media: copper, fiber, coax
+▪ unguided media:
+• signals propagate freely, 
+e.g., radio
+Introduction: 1-22
+
+[Page 64]
+Links: physical media
+▪ bit: propagates between
+transmitter/receiver pairs
+▪ physical link: what lies 
+between transmitter & 
+receiver
+▪ guided media: 
+• signals propagate in solid 
+media: copper, fiber, coax
+▪ unguided media:
+• signals propagate freely, 
+e.g., radio
+Twisted pair (TP)
+▪ two insulated copper wires
+• Category 5: 100 Mbps, 1 Gbps Ethernet
+• Category 6: 10Gbps Ethernet
+Introduction: 1-22
+
+[Page 65]
+Links: physical media
+Coaxial cable:
+▪ two concentric copper conductors
+▪ bidirectional
+▪ broadband:
+• multiple frequency channels on cable
+• 100’s Mbps per channel
+Introduction: 1-23
+
+[Page 66]
+Links: physical media
+Coaxial cable:
+▪ two concentric copper conductors
+▪ bidirectional
+▪ broadband:
+• multiple frequency channels on cable
+• 100’s Mbps per channel
+Fiber optic cable:
+▪ glass fiber carrying light pulses, each 
+pulse a bit
+▪ high-speed operation:
+• high-speed point-to-point 
+transmission (10’s-100’s Gbps)
+▪ low error rate: 
+• repeaters spaced far apart 
+• immune to electromagnetic noise
+Introduction: 1-23
+
+[Page 67]
+Links: physical media
+▪
+▪
+▪
+▪
+•
+•
+•
+▪
+•
+▪
+•
+▪
+•
+▪
+•
+▪
+•
+•
+Introduction: 1-24
+
+[Page 68]
+Links: physical media
+Wireless radio
+▪ signal carried in various 
+“bands” in electromagnetic 
+spectrum
+▪
+▪
+▪
+•
+•
+•
+▪
+•
+▪
+•
+▪
+•
+▪
+•
+▪
+•
+•
+Introduction: 1-24
+
+[Page 69]
+Links: physical media
+Wireless radio
+▪ signal carried in various 
+“bands” in electromagnetic 
+spectrum
+▪ no physical “wire”
+▪ broadcast, “half-duplex” 
+(sender to receiver)
+▪
+•
+•
+•
+▪
+•
+▪
+•
+▪
+•
+▪
+•
+▪
+•
+•
+Introduction: 1-24
+
+[Page 70]
+Links: physical media
+Wireless radio
+▪ signal carried in various 
+“bands” in electromagnetic 
+spectrum
+▪ no physical “wire”
+▪ broadcast, “half-duplex” 
+(sender to receiver)
+▪ propagation environment 
+effects:
+• reflection 
+• obstruction by objects
+• Interference/noise
+▪
+•
+▪
+•
+▪
+•
+▪
+•
+▪
+•
+•
+Introduction: 1-24
+
+[Page 71]
+Links: physical media
+Wireless radio
+▪ signal carried in various 
+“bands” in electromagnetic 
+spectrum
+▪ no physical “wire”
+▪ broadcast, “half-duplex” 
+(sender to receiver)
+▪ propagation environment 
+effects:
+• reflection 
+• obstruction by objects
+• Interference/noise
+Radio link types:
+▪
+•
+▪
+•
+▪
+•
+▪
+•
+▪
+•
+•
+Introduction: 1-24
+
+[Page 72]
+Links: physical media
+Wireless radio
+▪ signal carried in various 
+“bands” in electromagnetic 
+spectrum
+▪ no physical “wire”
+▪ broadcast, “half-duplex” 
+(sender to receiver)
+▪ propagation environment 
+effects:
+• reflection 
+• obstruction by objects
+• Interference/noise
+Radio link types:
+▪ Wireless LAN (WiFi)
+• 10-100’s Mbps; 10’s of meters
+▪
+•
+▪
+•
+▪
+•
+▪
+•
+•
+Introduction: 1-24
+
+[Page 73]
+Links: physical media
+Wireless radio
+▪ signal carried in various 
+“bands” in electromagnetic 
+spectrum
+▪ no physical “wire”
+▪ broadcast, “half-duplex” 
+(sender to receiver)
+▪ propagation environment 
+effects:
+• reflection 
+• obstruction by objects
+• Interference/noise
+Radio link types:
+▪ Wireless LAN (WiFi)
+• 10-100’s Mbps; 10’s of meters
+▪ wide-area (e.g., 4G/5G cellular)
+• 100’s Mbps (4G/5G) over ~10 Km 
+▪
+•
+▪
+•
+▪
+•
+•
+Introduction: 1-24
+
+[Page 74]
+Links: physical media
+Wireless radio
+▪ signal carried in various 
+“bands” in electromagnetic 
+spectrum
+▪ no physical “wire”
+▪ broadcast, “half-duplex” 
+(sender to receiver)
+▪ propagation environment 
+effects:
+• reflection 
+• obstruction by objects
+• Interference/noise
+Radio link types:
+▪ Wireless LAN (WiFi)
+• 10-100’s Mbps; 10’s of meters
+▪ wide-area (e.g., 4G/5G cellular)
+• 100’s Mbps (4G/5G) over ~10 Km 
+▪ Bluetooth: cable replacement
+• short distances, limited rates
+▪
+•
+▪
+•
+•
+Introduction: 1-24
+
+[Page 75]
+Links: physical media
+Wireless radio
+▪ signal carried in various 
+“bands” in electromagnetic 
+spectrum
+▪ no physical “wire”
+▪ broadcast, “half-duplex” 
+(sender to receiver)
+▪ propagation environment 
+effects:
+• reflection 
+• obstruction by objects
+• Interference/noise
+Radio link types:
+▪ Wireless LAN (WiFi)
+• 10-100’s Mbps; 10’s of meters
+▪ wide-area (e.g., 4G/5G cellular)
+• 100’s Mbps (4G/5G) over ~10 Km 
+▪ Bluetooth: cable replacement
+• short distances, limited rates
+▪ terrestrial  microwave
+• point-to-point; 45 Mbps channels
+▪
+•
+•
+Introduction: 1-24
+
+[Page 76]
+Links: physical media
+Wireless radio
+▪ signal carried in various 
+“bands” in electromagnetic 
+spectrum
+▪ no physical “wire”
+▪ broadcast, “half-duplex” 
+(sender to receiver)
+▪ propagation environment 
+effects:
+• reflection 
+• obstruction by objects
+• Interference/noise
+Radio link types:
+▪ Wireless LAN (WiFi)
+• 10-100’s Mbps; 10’s of meters
+▪ wide-area (e.g., 4G/5G cellular)
+• 100’s Mbps (4G/5G) over ~10 Km 
+▪ Bluetooth: cable replacement
+• short distances, limited rates
+▪ terrestrial  microwave
+• point-to-point; 45 Mbps channels
+▪ satellite
+• up to < 100 Mbps (Starlink) downlink
+• 270 msec end-end delay (geostationary)
+Introduction: 1-24
+
+[Page 77]
+Chapter 1: roadmap
+Introduction: 1-25
+▪ What is the Internet?
+▪ What is a protocol?
+▪ Network edge: hosts, access network, 
+physical media
+▪ Network core: packet/circuit 
+switching, internet structure
+▪ Performance: loss, delay, throughput
+▪ Security
+▪ Protocol layers, service models
+▪ History
+
+[Page 78]
+The network core
+▪ mesh of interconnected routers
+▪
+•
+mobile network
+home network
+enterprise
+network
+national or global ISP
+local or 
+regional ISP
+datacenter 
+network
+content 
+provider 
+network
+Introduction: 1-26
+
+[Page 79]
+The network core
+▪ mesh of interconnected routers
+▪ packet-switching: hosts break 
+application-layer messages into 
+packets
+•
+mobile network
+home network
+enterprise
+network
+national or global ISP
+local or 
+regional ISP
+datacenter 
+network
+content 
+provider 
+network
+Introduction: 1-26
+
+[Page 80]
+The network core
+▪ mesh of interconnected routers
+▪ packet-switching: hosts break 
+application-layer messages into 
+packets
+• network forwards packets from one 
+router to the next, across links on 
+path from source to destination
+mobile network
+home network
+enterprise
+network
+national or global ISP
+local or 
+regional ISP
+datacenter 
+network
+content 
+provider 
+network
+Introduction: 1-26
+
+[Page 81]
+Two key network-core functions
+▪
+▪
+Introduction: 1-27
+
+[Page 82]
+Two key network-core functions
+1
+23
+routing algorithm
+header value output link
+0100
+0101
+0111
+1001
+3
+2
+2
+1
+local forwarding table
+▪
+▪
+Introduction: 1-27
+
+[Page 83]
+Two key network-core functions
+1
+23
+destination address in arriving
+packet’s header
+routing algorithm
+header value output link
+0100
+0101
+0111
+1001
+3
+2
+2
+1
+local forwarding tableForwarding:
+▪ aka “switching”
+▪ local action: 
+move arriving 
+packets from 
+router’s input link 
+to appropriate 
+router output link
+local forwarding table
+Introduction: 1-27
+
+[Page 84]
+Two key network-core functions
+1
+23
+destination address in arriving
+packet’s header
+routing algorithm
+header value output link
+0100
+0101
+0111
+1001
+3
+2
+2
+1
+local forwarding tableForwarding:
+▪ aka “switching”
+▪ local action: 
+move arriving 
+packets from 
+router’s input link 
+to appropriate 
+router output link
+Routing: 
+▪ global action: 
+determine source-
+destination paths 
+taken by packets
+▪ routing algorithms
+routing algorithm
+Introduction: 1-27
+
+[Page 85]
+routing
+Introduction: 1-28
+
+[Page 86]
+routing
+Introduction: 1-28
+
+[Page 87]
+Introduction: 1-29
+
+[Page 88]
+Introduction: 1-29
+
+[Page 89]
+Introduction: 1-29
+
+[Page 90]
+forwarding
+ forwarding
+Introduction: 1-29
+
+[Page 91]
+Packet-switching: store-and-forward
+▪ packet transmission delay: takes L/R seconds to 
+transmit (push out) L-bit packet into link at R bps
+▪
+source
+R bps
+destination123
+L bits
+per packet
+R bps
+Introduction: 1-30
+
+[Page 92]
+Packet-switching: store-and-forward
+▪ packet transmission delay: takes L/R seconds to 
+transmit (push out) L-bit packet into link at R bps
+▪
+source
+R bps
+destination123
+L bits
+per packet
+R bps
+One-hop numerical example:
+▪ L = 10 Kbits
+▪ R = 100 Mbps
+▪ one-hop transmission delay 
+= 0.1 msec
+Introduction: 1-30
+
+[Page 93]
+Packet-switching: store-and-forward
+▪ packet transmission delay: takes L/R seconds to 
+transmit (push out) L-bit packet into link at R bps
+▪ store and forward: entire packet must  arrive at 
+router before it can be transmitted on next link
+source
+R bps
+destination123
+L bits
+per packet
+R bps
+One-hop numerical example:
+▪ L = 10 Kbits
+▪ R = 100 Mbps
+▪ one-hop transmission delay 
+= 0.1 msec
+Introduction: 1-30
+
+[Page 94]
+Packet-switching: queueing
+A
+B
+CR = 100 Mb/s
+R = 1.5 Mb/s D
+E
+queue of packets
+waiting for transmission 
+over output link
+Introduction: 1-31
+
+[Page 95]
+Packet-switching: queueing
+A
+B
+CR = 100 Mb/s
+R = 1.5 Mb/s D
+E
+queue of packets
+waiting for transmission 
+over output link
+Queueing occurs when work arrives faster than it can be serviced:
+Introduction: 1-31
+
+[Page 96]
+Packet-switching: queueing
+A
+B
+CR = 100 Mb/s
+R = 1.5 Mb/s D
+E
+queue of packets
+waiting for transmission 
+over output link
+Introduction: 1-32
+
+[Page 97]
+Packet-switching: queueing
+A
+B
+CR = 100 Mb/s
+R = 1.5 Mb/s D
+E
+queue of packets
+waiting for transmission 
+over output link
+Packet queuing and loss: if arrival rate (in bps) to link exceeds 
+transmission rate (bps) of link for some period of time:
+▪ packets will queue, waiting to be transmitted on output link 
+▪ packets can be dropped (lost) if memory (buffer) in router fills up
+Introduction: 1-32
+
+[Page 98]
+Alternative to packet switching: circuit switching
+end-end resources allocated to, 
+reserved for “call” between source 
+and destination
+▪
+•
+▪
+•
+▪
+▪
+Introduction: 1-33
+
+[Page 99]
+Alternative to packet switching: circuit switching
+end-end resources allocated to, 
+reserved for “call” between source 
+and destination
+▪ in diagram, each link has four circuits. 
+• call gets 2nd circuit in top link and 1st
+circuit in right link.
+▪
+•
+▪
+▪
+Introduction: 1-33
+
+[Page 100]
+Alternative to packet switching: circuit switching
+end-end resources allocated to, 
+reserved for “call” between source 
+and destination
+▪ in diagram, each link has four circuits. 
+• call gets 2nd circuit in top link and 1st
+circuit in right link.
+▪ dedicated resources: no sharing
+• circuit-like (guaranteed) performance
+▪
+▪
+Introduction: 1-33
+
+[Page 101]
+Alternative to packet switching: circuit switching
+end-end resources allocated to, 
+reserved for “call” between source 
+and destination
+▪ in diagram, each link has four circuits. 
+• call gets 2nd circuit in top link and 1st
+circuit in right link.
+▪ dedicated resources: no sharing
+• circuit-like (guaranteed) performance
+▪ circuit segment idle if not used by call (no 
+sharing)
+▪
+Introduction: 1-33
+
+[Page 102]
+Alternative to packet switching: circuit switching
+end-end resources allocated to, 
+reserved for “call” between source 
+and destination
+▪ in diagram, each link has four circuits. 
+• call gets 2nd circuit in top link and 1st
+circuit in right link.
+▪ dedicated resources: no sharing
+• circuit-like (guaranteed) performance
+▪ circuit segment idle if not used by call (no 
+sharing)
+▪ commonly used in traditional telephone networks
+Introduction: 1-33
+
+[Page 103]
+Alternative to packet switching: circuit switching
+end-end resources allocated to, 
+reserved for “call” between source 
+and destination
+▪ in diagram, each link has four circuits. 
+• call gets 2nd circuit in top link and 1st
+circuit in right link.
+▪ dedicated resources: no sharing
+• circuit-like (guaranteed) performance
+▪ circuit segment idle if not used by call (no 
+sharing)
+* Check out the online interactive exercises for more examples: http://gaia.cs.umass.edu/kurose_ross/interactive
+▪ commonly used in traditional telephone networks
+Introduction: 1-33
+
+[Page 104]
+Circuit switching: FDM and TDM
+frequency
+time
+4 usersFrequency Division Multiplexing (FDM)
+▪ optical, electromagnetic frequencies 
+divided into (narrow) frequency 
+bands
+Introduction: 1-34
+
+[Page 105]
+Circuit switching: FDM and TDM
+frequency
+time
+4 usersFrequency Division Multiplexing (FDM)
+▪ optical, electromagnetic frequencies 
+divided into (narrow) frequency 
+bands
+▪ each call allocated its own band, can 
+transmit at max rate of that narrow 
+band 
+Introduction: 1-34
+
+[Page 106]
+Circuit switching: FDM and TDM
+frequency
+time
+4 usersFrequency Division Multiplexing (FDM)
+▪ optical, electromagnetic frequencies 
+divided into (narrow) frequency 
+bands
+▪ each call allocated its own band, can 
+transmit at max rate of that narrow 
+band 
+Introduction: 1-34
+
+[Page 107]
+Circuit switching: FDM and TDM
+frequency
+time
+frequency
+time
+4 usersFrequency Division Multiplexing (FDM)
+▪ optical, electromagnetic frequencies 
+divided into (narrow) frequency 
+bands
+Time Division Multiplexing (TDM)
+▪ time divided into slots
+▪ each call allocated its own band, can 
+transmit at max rate of that narrow 
+band 
+Introduction: 1-34
+
+[Page 108]
+Circuit switching: FDM and TDM
+frequency
+time
+frequency
+time
+4 usersFrequency Division Multiplexing (FDM)
+▪ optical, electromagnetic frequencies 
+divided into (narrow) frequency 
+bands
+Time Division Multiplexing (TDM)
+▪ time divided into slots
+▪ each call allocated its own band, can 
+transmit at max rate of that narrow 
+band 
+Introduction: 1-34
+
+[Page 109]
+Circuit switching: FDM and TDM
+frequency
+time
+frequency
+time
+4 usersFrequency Division Multiplexing (FDM)
+▪ optical, electromagnetic frequencies 
+divided into (narrow) frequency 
+bands
+Time Division Multiplexing (TDM)
+▪ time divided into slots
+▪ each call allocated its own band, can 
+transmit at max rate of that narrow 
+band 
+▪ each call allocated periodic slot(s), can 
+transmit at maximum rate of (wider) 
+frequency band (only)  during its time 
+slot(s)
+Introduction: 1-34
+
+[Page 110]
+Circuit switching: FDM and TDM
+frequency
+time
+frequency
+time
+4 usersFrequency Division Multiplexing (FDM)
+▪ optical, electromagnetic frequencies 
+divided into (narrow) frequency 
+bands
+Time Division Multiplexing (TDM)
+▪ time divided into slots
+▪ each call allocated its own band, can 
+transmit at max rate of that narrow 
+band 
+▪ each call allocated periodic slot(s), can 
+transmit at maximum rate of (wider) 
+frequency band (only)  during its time 
+slot(s)
+Introduction: 1-34
+
+[Page 111]
+Circuit switching: FDM and TDM
+frequency
+time
+frequency
+time
+4 usersFrequency Division Multiplexing (FDM)
+▪ optical, electromagnetic frequencies 
+divided into (narrow) frequency 
+bands
+Time Division Multiplexing (TDM)
+▪ time divided into slots
+▪ each call allocated its own band, can 
+transmit at max rate of that narrow 
+band 
+▪ each call allocated periodic slot(s), can 
+transmit at maximum rate of (wider) 
+frequency band (only)  during its time 
+slot(s)
+Introduction: 1-34
+
+[Page 112]
+Circuit switching: FDM and TDM
+frequency
+time
+frequency
+time
+4 usersFrequency Division Multiplexing (FDM)
+▪ optical, electromagnetic frequencies 
+divided into (narrow) frequency 
+bands
+Time Division Multiplexing (TDM)
+▪ time divided into slots
+▪ each call allocated its own band, can 
+transmit at max rate of that narrow 
+band 
+▪ each call allocated periodic slot(s), can 
+transmit at maximum rate of (wider) 
+frequency band (only)  during its time 
+slot(s)
+Introduction: 1-34
+
+[Page 113]
+Packet switching versus circuit switching
+example:
+▪ 1 Gb/s link
+▪ each user: 
+• 100 Mb/s when “active”
+• active 10% of time
+Q: how many users can use this network under circuit-switching and packet switching?
+N
+users 1 Gbps link
+Introduction: 1-35
+
+[Page 114]
+Packet switching versus circuit switching
+example:
+▪ 1 Gb/s link
+▪ each user: 
+• 100 Mb/s when “active”
+• active 10% of time
+Q: how many users can use this network under circuit-switching and packet switching?
+N
+users 1 Gbps link
+▪ circuit-switching: 10 users
+Introduction: 1-35
+
+[Page 115]
+Packet switching versus circuit switching
+example:
+▪ 1 Gb/s link
+▪ each user: 
+• 100 Mb/s when “active”
+• active 10% of time
+Q: how many users can use this network under circuit-switching and packet switching?
+N
+users 1 Gbps link
+▪ circuit-switching: 10 users
+Q: how did we get value 0.0004?
+A: HW problem (for those with 
+course in probability only)
+▪ packet switching: with 35 users, 
+probability > 10 active at same time 
+is less than .0004 *
+Introduction: 1-35
+
+[Page 116]
+Packet switching versus circuit switching
+example:
+▪ 1 Gb/s link
+▪ each user: 
+• 100 Mb/s when “active”
+• active 10% of time
+Q: how many users can use this network under circuit-switching and packet switching?
+* Check out the online interactive exercises for more examples: http://gaia.cs.umass.edu/kurose_ross/interactive
+N
+users 1 Gbps link
+▪ circuit-switching: 10 users
+Q: how did we get value 0.0004?
+A: HW problem (for those with 
+course in probability only)
+▪ packet switching: with 35 users, 
+probability > 10 active at same time 
+is less than .0004 *
+Introduction: 1-35
+
+[Page 117]
+Packet switching versus circuit switching
+▪
+•
+•
+▪
+•
+▪
+•
+Is packet switching a “slam dunk winner”?
+Introduction: 1-36
+
+[Page 118]
+Packet switching versus circuit switching
+▪ great for “bursty” data – sometimes has data to send, but at other times not
+• resource sharing
+• simpler, no call setup
+▪
+•
+▪
+•
+Is packet switching a “slam dunk winner”?
+Introduction: 1-36
+
+[Page 119]
+Packet switching versus circuit switching
+▪ great for “bursty” data – sometimes has data to send, but at other times not
+• resource sharing
+• simpler, no call setup
+▪ excessive congestion possible: packet delay and loss due to buffer overflow
+• protocols needed for reliable data transfer, congestion control
+▪
+•
+Is packet switching a “slam dunk winner”?
+Introduction: 1-36
+
+[Page 120]
+Packet switching versus circuit switching
+▪ great for “bursty” data – sometimes has data to send, but at other times not
+• resource sharing
+• simpler, no call setup
+▪ excessive congestion possible: packet delay and loss due to buffer overflow
+• protocols needed for reliable data transfer, congestion control
+▪ Q: How to provide circuit-like behavior with packet-switching?
+• “It’s complicated.” We’ll study various techniques that try to make packet 
+switching as “circuit-like” as possible.
+Is packet switching a “slam dunk winner”?
+Introduction: 1-36
+
+[Page 121]
+Packet switching versus circuit switching
+▪ great for “bursty” data – sometimes has data to send, but at other times not
+• resource sharing
+• simpler, no call setup
+▪ excessive congestion possible: packet delay and loss due to buffer overflow
+• protocols needed for reliable data transfer, congestion control
+▪ Q: How to provide circuit-like behavior with packet-switching?
+• “It’s complicated.” We’ll study various techniques that try to make packet 
+switching as “circuit-like” as possible.
+Is packet switching a “slam dunk winner”?
+Q: human analogies of reserved resources (circuit switching) versus 
+on-demand allocation (packet switching)?
+Introduction: 1-36
+
+[Page 122]
+Internet structure: a “network of networks”
+▪
+▪
+•
+▪
+•
+mobile network
+home network
+enterprise
+network
+national or global ISP
+local or 
+regional ISP
+datacenter 
+network
+content 
+provider 
+network
+
+[Page 123]
+Internet structure: a “network of networks”
+▪ hosts connect to Internet via access 
+Internet Service Providers (ISPs)
+▪
+•
+▪
+•
+mobile network
+home network
+enterprise
+network
+national or global ISP
+local or 
+regional ISP
+datacenter 
+network
+content 
+provider 
+network
+
+[Page 124]
+Internet structure: a “network of networks”
+▪ hosts connect to Internet via access 
+Internet Service Providers (ISPs)
+▪ access ISPs in turn must be 
+interconnected
+• so that any two hosts (anywhere!) 
+can send packets to each other
+▪
+•
+mobile network
+home network
+enterprise
+network
+national or global ISP
+local or 
+regional ISP
+datacenter 
+network
+content 
+provider 
+network
+
+[Page 125]
+Internet structure: a “network of networks”
+▪ hosts connect to Internet via access 
+Internet Service Providers (ISPs)
+▪ access ISPs in turn must be 
+interconnected
+• so that any two hosts (anywhere!) 
+can send packets to each other
+▪ resulting network of networks is 
+very complex
+• evolution driven by economics,
+national policies
+mobile network
+home network
+enterprise
+network
+national or global ISP
+local or 
+regional ISP
+datacenter 
+network
+content 
+provider 
+network
+
+[Page 126]
+Internet structure: a “network of networks”
+▪ hosts connect to Internet via access 
+Internet Service Providers (ISPs)
+▪ access ISPs in turn must be 
+interconnected
+• so that any two hosts (anywhere!) 
+can send packets to each other
+▪ resulting network of networks is 
+very complex
+• evolution driven by economics,
+national policies
+Let’s take a stepwise approach to describe current Internet structure
+mobile network
+home network
+enterprise
+network
+national or global ISP
+local or 
+regional ISP
+datacenter 
+network
+content 
+provider 
+network
+
+[Page 127]
+Internet structure: a “network of networks”
+Question: given millions of access ISPs, how to connect them together?
+access
+net
+access
+net
+access
+net
+access
+net
+access
+net
+access
+net
+access
+net
+access
+net
+access
+net
+access
+net
+access
+net
+access
+net
+access
+net
+access
+netaccess
+net
+access
+net
+Introduction: 1-38
+
+[Page 128]
+Internet structure: a “network of networks”
+Question: given millions of access ISPs, how to connect them together?
+access
+net
+access
+net
+access
+net
+access
+net
+access
+net
+access
+net
+access
+net
+access
+net
+access
+net
+access
+net
+access
+net
+access
+net
+access
+net
+access
+netaccess
+net
+access
+net
+Introduction: 1-39
+
+[Page 129]
+Internet structure: a “network of networks”
+Question: given millions of access ISPs, how to connect them together?
+access
+net
+access
+net
+access
+net
+access
+net
+access
+net
+access
+net
+access
+net
+access
+net
+access
+net
+access
+net
+access
+net
+access
+net
+access
+net
+access
+netaccess
+net
+access
+net
+connecting each access ISP to 
+each other directly doesn’t scale: 
+O(N2) connections.
+Introduction: 1-39
+
+[Page 130]
+Internet structure: a “network of networks”
+Option: connect each access ISP to one global transit ISP? 
+Customer and provider ISPs have economic agreement.
+access
+net
+access
+net
+access
+net
+access
+net
+access
+net
+access
+net
+access
+net
+access
+net
+access
+net
+access
+net
+access
+net
+access
+net
+access
+net
+access
+netaccess
+net
+access
+net
+Introduction: 1-40
+
+[Page 131]
+Internet structure: a “network of networks”
+Option: connect each access ISP to one global transit ISP? 
+Customer and provider ISPs have economic agreement.
+global
+ISP
+access
+net
+access
+net
+access
+net
+access
+net
+access
+net
+access
+net
+access
+net
+access
+net
+access
+net
+access
+net
+access
+net
+access
+net
+access
+net
+access
+netaccess
+net
+access
+net
+Introduction: 1-40
+
+[Page 132]
+ISP A
+ISP C
+ISP B
+Internet structure: a “network of networks”
+access
+net
+access
+net
+access
+net
+access
+net
+access
+net
+access
+net
+access
+net
+access
+net
+access
+net
+access
+net
+access
+net
+access
+net
+access
+net
+access
+netaccess
+net
+access
+net
+But if one global ISP is viable business, there will be competitors ….
+Introduction: 1-41
+
+[Page 133]
+ISP A
+ISP C
+ISP B
+Internet structure: a “network of networks”
+access
+net
+access
+net
+access
+net
+access
+net
+access
+net
+access
+net
+access
+net
+access
+net
+access
+net
+access
+net
+access
+net
+access
+net
+access
+net
+access
+netaccess
+net
+access
+net
+But if one global ISP is viable business, there will be competitors …. who will 
+want to be connected
+Introduction: 1-42
+
+[Page 134]
+ISP A
+ISP C
+ISP B
+Internet structure: a “network of networks”
+access
+net
+access
+net
+access
+net
+access
+net
+access
+net
+access
+net
+access
+net
+access
+net
+access
+net
+access
+net
+access
+net
+access
+net
+access
+net
+access
+netaccess
+net
+access
+net
+But if one global ISP is viable business, there will be competitors …. who will 
+want to be connected
+IXP
+Internet exchange point 
+IXP
+Introduction: 1-42
+
+[Page 135]
+ISP A
+ISP C
+ISP B
+Internet structure: a “network of networks”
+access
+net
+access
+net
+access
+net
+access
+net
+access
+net
+access
+net
+access
+net
+access
+net
+access
+net
+access
+net
+access
+net
+access
+net
+access
+net
+access
+netaccess
+net
+access
+net
+But if one global ISP is viable business, there will be competitors …. who will 
+want to be connected
+IXP
+peering link
+Internet exchange point 
+IXP
+Introduction: 1-42
+
+[Page 136]
+ISP A
+ISP C
+ISP B
+Internet structure: a “network of networks”
+access
+net
+access
+net
+access
+net
+access
+net
+access
+net
+access
+net
+access
+net
+access
+net
+access
+net
+access
+net
+access
+net
+… and regional networks may arise to connect access nets to ISPs 
+IXP
+IXP
+access
+net
+access
+net
+regional ISP
+access
+net access
+net
+access
+net
+Introduction: 1-43
+
+[Page 137]
+ISP A
+ISP C
+ISP B
+Internet structure: a “network of networks”
+access
+net
+access
+net
+access
+net
+access
+net
+access
+net
+access
+net
+access
+net
+access
+net
+access
+net
+access
+net
+access
+net
+… and content provider networks  (e.g., Google, Microsoft,  Akamai) may 
+run their own network, to bring services, content close to end users
+IXP
+IXP
+access
+net
+access
+net
+access
+net access
+net
+access
+net
+Content provider network
+regional ISP
+Introduction: 1-44
+
+[Page 138]
+Internet structure: a “network of networks”
+At “center”: small # of well-connected large networks
+▪ “tier-1” commercial ISPs (e.g., Level 3, Sprint, AT&T, NTT), national & international coverage
+▪ content provider networks (e.g., Google, Facebook): private network that connects its 
+data centers to Internet, often bypassing tier-1, regional ISPs
+Tier 1 ISP Tier 1 ISP
+IXP
+Google
+IXPIXP
+Introduction: 1-45
+
+[Page 139]
+Internet structure: a “network of networks”
+At “center”: small # of well-connected large networks
+▪ “tier-1” commercial ISPs (e.g., Level 3, Sprint, AT&T, NTT), national & international coverage
+▪ content provider networks (e.g., Google, Facebook): private network that connects its 
+data centers to Internet, often bypassing tier-1, regional ISPs
+Regional ISP Regional ISP
+Tier 1 ISP Tier 1 ISP
+IXP
+Google
+IXPIXP
+Introduction: 1-45
+
+[Page 140]
+Internet structure: a “network of networks”
+access
+ISP
+access
+ISP
+access
+ISP
+access
+ISP
+access
+ISP
+access
+ISP
+access
+ISP
+access
+ISP
+At “center”: small # of well-connected large networks
+▪ “tier-1” commercial ISPs (e.g., Level 3, Sprint, AT&T, NTT), national & international coverage
+▪ content provider networks (e.g., Google, Facebook): private network that connects its 
+data centers to Internet, often bypassing tier-1, regional ISPs
+Regional ISP Regional ISP
+Tier 1 ISP Tier 1 ISP
+IXP
+Google
+IXPIXP
+Introduction: 1-45

@@ -1,0 +1,27 @@
+{
+  "manifest_version": 3,
+  "name": "QuizVisionHelper",
+  "version": "1.0.0",
+  "description": "Captures the active quiz tab on Alt+Q, analyzes it with Gemini Vision, and selects or subtly marks the matching multiple-choice option.",
+  "permissions": [
+    "activeTab",
+    "scripting"
+  ],
+  "host_permissions": [
+    "<all_urls>"
+  ],
+  "background": {
+    "service_worker": "background.js"
+  },
+  "content_scripts": [
+    {
+      "matches": [
+        "<all_urls>"
+      ],
+      "js": [
+        "content.js"
+      ],
+      "run_at": "document_idle"
+    }
+  ]
+}
